@@ -2,7 +2,7 @@
 <body>
 <!--StartFragment--><p class="MsoNormal" times="" new="" roman",="" serif;"="" style="box-sizing: border-box; margin: 0cm 0cm 7.5pt; color: rgb(0, 0, 0); font-family: &quot;Open Sans&quot;, sans-serif; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; font-size: 12pt;"><b style="box-sizing: border-box; font-weight: 700;"><span style="box-sizing: border-box; font-size: 14pt; font-family: Verdana, sans-serif;">Compras</span></b><span open="" sans",="" sans-serif;"="" style="box-sizing: border-box; font-size: 10.5pt;"><o:p style="box-sizing: border-box;"></o:p></span></p>
 
-COLUNA | DESCRIÇÃO | TIPO | RESTRIÇÃO
+COLUNA | DESCRIÇÃO | FORMATO | RESTRIÇÃO
 -- | -- | -- | -- | 
 Número do Contrato | Número que identifica o contrato no ComprasNet  | NVARCHAR(MAX) | NULL
 Objeto | Objeto do contrato  | NVARCHAR(MAX)  |  NULL
