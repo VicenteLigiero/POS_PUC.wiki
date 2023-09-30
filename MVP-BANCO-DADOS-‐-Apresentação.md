@@ -6,19 +6,17 @@
 
 ### 2. Dicionário de Dados
 
-### 3. Meta Dados
+### 3. Pipeline
 
-### 4. Pipeline
+### 4. Fluxo de Dados
 
-### 5. Fluxo de Dados
+### 5. Scripts
 
-### 6. Scripts
+### 6. Dados Consolidados
 
-### 7. Dados Consolidados
+### 7. Análise
+7.1 Conclusões
 
-### 8. Análise
-8.1 Conclusões
-
-### 9. Desafios
+### 8. Desafios
  
  
