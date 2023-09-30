@@ -5,9 +5,12 @@
  1. Documento de Visão
 
  2. Dicionário de Dados
- 2.1. [Tabela Compras](https://github.com/VicenteLigiero/POS_PUC/wiki/Tabela-Compras)
- 2.2. [Tabela Item Compras](https://github.com/VicenteLigiero/POS_PUC/wiki/Tabela-Item-Compras)
- 2.3. [Termo Aditivo](https://github.com/VicenteLigiero/POS_PUC/wiki/Termo-Aditivo)
+
+    2.1. [Tabela Compras](https://github.com/VicenteLigiero/POS_PUC/wiki/Tabela-Compras)
+
+    2.2. [Tabela Item Compras](https://github.com/VicenteLigiero/POS_PUC/wiki/Tabela-Item-Compras)
+
+    2.3. [Termo Aditivo](https://github.com/VicenteLigiero/POS_PUC/wiki/Termo-Aditivo)
 
  3. Pipeline
 
