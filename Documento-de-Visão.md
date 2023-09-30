@@ -1,7 +1,5 @@
 # **PUC - MVP - Banco de Dados**
 
-## _Visão_
-
 ### 1. Objetivo 
 Contextualizar e descrever o problema, informar a solução, definindo o seu escopo e identificando as restrições que a limitam.
 
