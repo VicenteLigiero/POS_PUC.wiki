@@ -2,7 +2,7 @@
 
 ## _Índice_
 
- 1. Documento de Visão
+ 1. [Documento de Visão](https://github.com/VicenteLigiero/POS_PUC/wiki/Documento-de-Vis%C3%A3o)
 
  2. Dicionário de Dados
 
