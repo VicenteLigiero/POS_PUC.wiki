@@ -12,7 +12,7 @@
 
     2.3. [Termo Aditivo](https://github.com/VicenteLigiero/POS_PUC/wiki/Termo-Aditivo)
 
- 3. Pipeline
+ 3. [Pipeline](https://github.com/VicenteLigiero/POS_PUC/wiki/Pipeline)
 
  4. Fluxo de Dados
 
