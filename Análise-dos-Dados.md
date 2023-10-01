@@ -26,5 +26,13 @@ A empresa que teve maior variação foi a Formatto Representações e Soluções
 
 Análise realizada utilizando a Página Modalidade do Painel e os dados obtidos via query [Consulta_Total_Fornecedor_Orgao_Valor](https://github.com/VicenteLigiero/POS_PUC/wiki/Consultas-a-Base-de-Dados), O Fornecedor com maior montante contratual é a Formatto Representações e Soluções LTDA, totalizando R$ 28.549.804.596.800, em quantidade de contratos o fornecedor com maior quantidade de contratos é a Positivo Tecnologia SA com 16 contratos, seguido a Multilaser Industrial SA com 9 contratos e da Mcr Sistemas e Consultoria LTDA com 8 contratos.
 
+## Conclusão
+
+Com base nas análises realizadas acima, alguns dados chamam a atenção, como o montante de contratação, a concentração em determinados ministério, é sabido que Saúde e Educação são os que mais demanda investimento, o posicionamento do Ministério da Defesa foi algo inusitado que requer maior aprofundamento para conclusões com maior embasamento.
+
+Relativo a modalidade de contratação, o uso de inexigibilidade é algo que requer um aprofundamento, uma vez que essa modalidade apesar de prevista em Lei, permite a contratação direta, o que pode prejudicar a lisura do processo.
+
+Outro ponto que chama a atenção é a diferença entre o valor inicial e final do contrato, apesar de aditivos ser algo previsto e legal, é preciso moderação, variações grandes precisam ser aprofundadas para a correta interpretação e conclusão dos fatos, mas no geral indica que houve falha na estimativa para a licitação.
+
 [*Inexigibilidade](https://www.jusbrasil.com.br/artigos/quais-sao-as-hipoteses-de-dispensa-e-inexigibilidade-de-licitacao/694127440#:~:text=A%20inexigibilidade%20de%20licita%C3%A7%C3%A3o%20est%C3%A1%20prevista%20no%20art.,haver%C3%A1%20inexigibilidade%20sempre%20que%20a%20competi%C3%A7%C3%A3o%20for%20invi%C3%A1vel.)
 
