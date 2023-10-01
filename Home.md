@@ -14,14 +14,13 @@
 
  3. [Pipeline](https://github.com/VicenteLigiero/POS_PUC/wiki/Pipeline)
 
- 4. Fluxo de Dados
+ 4. [Conjunto de Dados](https://github.com/VicenteLigiero/POS_PUC/wiki/Conjunto-de-Dados)
 
- 5. Scripts
+ 5. [Consultas a Base de Dados](https://github.com/VicenteLigiero/POS_PUC/wiki/Consultas-a-Base-de-Dados)
 
- 6. Dados Consolidados
+ 6. [Dados Consolidados](https://github.com/VicenteLigiero/DadosConsultas)
 
- 7. Análise
-7.1 Conclusões
+ 7. [Análise e Conclusões](https://github.com/VicenteLigiero/POS_PUC/wiki/An%C3%A1lise-dos-Dados)
 
  8. Desafios
 
