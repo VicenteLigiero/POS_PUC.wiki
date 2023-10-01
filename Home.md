@@ -22,7 +22,7 @@
 
  7. [Análise e Conclusões](https://github.com/VicenteLigiero/POS_PUC/wiki/An%C3%A1lise-dos-Dados)
 
- 8. Desafios
+ 8. [Construção do MVP](https://github.com/VicenteLigiero/POS_PUC/wiki/Constru%C3%A7%C3%A3o-do-MVP)
 
 
  
